@@ -2,7 +2,11 @@
 name = "Kanchan"
 skills = ["Python", "SQL", "Pandas", "Machine Learning"]
 
+
 print("Welcome to data science!")
+
+print("Welcome to Machine Learning!")
+
 
 print("Name:", name)
 print("My Skills:")
