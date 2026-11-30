@@ -2,7 +2,11 @@
 name = "Kanchan"
 skills = ["Python", "SQL", "Pandas", "Machine Learning"]
 
-print("Welcome to my Github journey!")
+
+print("Welcome to data science!")
+
+print("Welcome to Machine Learning!")
+
 
 print("Name:", name)
 print("My Skills:")
@@ -23,3 +27,5 @@ print("-Machine Learning")
 print("-Git and GitHub")
 
 print("This is my feature-login branch!")
+
+print("I am learning GitHub Pull Requests!")
